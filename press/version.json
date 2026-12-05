@@ -1,0 +1,8 @@
+{
+ "producto": "press",
+ "version": "1.0",
+ "url": "",
+ "sha256": "",
+ "notas": "Plantilla. Este archivo lo reemplaza firmar_actualizacion.py en cada version.",
+ "firma": ""
+}
